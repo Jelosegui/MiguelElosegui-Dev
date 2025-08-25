@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miguel Elósegui - Software Engineer with 6+ years experience and C2 English certification">
+    <meta name="keywords" content="Software Engineer, Full Stack Developer, C2 English, .NET, React, Miguel Elósegui">
+    <title>Miguel Elósegui | Software Engineer | C2 English Certified</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-container" id="navbar">
+        <div class="nav-content">
+            <div class="nav-logo" data-aos="fade-down">ME</div>
+            <div class="nav-menu">
+                <a href="#experience" class="nav-link" data-en="Experience" data-es="Experiencia">Experience</a>
+                <a href="#skills" class="nav-link" data-en="Skills" data-es="Habilidades">Skills</a>
+                <a href="#education" class="nav-link" data-en="Education" data-es="Educación">Education</a>
+                <a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a>
+                <div class="lang-toggle">
+                    <button class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                    <button class="lang-btn" onclick="setLanguage('es')">ES</button>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title" data-aos="fade-up">
+                    <span data-en="Hello, I'm" data-es="Hola, soy">Hello, I'm</span><br>
+                    <span class="gradient-text glitch" data-text="Miguel Elósegui">Miguel Elósegui</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100" data-en="Software Engineer" data-es="Ingeniero de Software">Software Engineer</p>
+                
+                <div class="hero-badges" data-aos="fade-up" data-aos-delay="200">
+                    <div class="badge badge-gold floating">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        <span data-en="C2 English Certified" data-es="Inglés C2 Certificado">C2 English Certified</span>
+                    </div>
+                    <div class="badge">
+                        <span data-en="6+ Years Experience" data-es="6+ Años de Experiencia">6+ Years Experience</span>
+                    </div>
+                    <div class="badge">
+                        <span data-en="Full Stack Developer" data-es="Desarrollador Full Stack">Full Stack Developer</span>
+                    </div>
+                </div>
+
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300" data-en="Passionate about building scalable solutions and collaborating with international teams. Specialized in enterprise applications with modern technologies and best practices." data-es="Apasionado por construir soluciones escalables y colaborar con equipos internacionales. Especializado en aplicaciones empresariales con tecnologías modernas y mejores prácticas.">
+                    Passionate about building scalable solutions and collaborating with international teams. Specialized in enterprise applications with modern technologies and best practices.
+                </p>
+
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#contact" class="btn btn-primary btn-hover-effect">
+                        <span data-en="Get in Touch" data-es="Contactar">Get in Touch</span>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-stats" data-aos="fade-left" data-aos-delay="500">
+                <div class="cert-highlight">
+                    <div class="cert-badge">EF SET</div>
+                    <div class="cert-title">ENGLISH CERTIFICATE</div>
+                    <div class="cert-score counting" data-target="C2">C2</div>
+                    <a href="https://cert.efset.org/9bmGiy" target="_blank" class="cert-link" data-en="Verify Certificate →" data-es="Verificar Certificado →">Verify Certificate →</a>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="600">
+                        <span class="stat-number counting" data-target="6">0</span>
+                        <span class="stat-label" data-en="Years Coding" data-es="Años Programando">Years Coding</span>
+                    </div>
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="700">
+                        <span class="stat-number counting" data-target="10">0</span>
+                        <span class="stat-label" data-en="Technologies" data-es="Tecnologías">Technologies</span>
+                    </div>
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="800">
+                        <span class="stat-number counting" data-target="3">0</span>
+                        <span class="stat-label" data-en="Companies" data-es="Empresas">Companies</span>
+                    </div>
+                    <div class="stat-card" data-aos="zoom-in" data-aos-delay="900">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label" data-en="Remote Ready" data-es="Listo para trabajar remotamente">Remote Ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-gray section-diagonal" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up" data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-en="Building enterprise solutions with international teams" data-es="Construyendo soluciones empresariales con equipos internacionales">Building enterprise solutions with international teams</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-progress"></div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span data-en="March 2022 - Present" data-es="Marzo 2022 - Presente">March 2022 - Present</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="company-logo">
+                        </div>
+                        <div class="timeline-header">
+                            <h3 class="company-name">Exela Technologies</h3>
+                            <span class="job-title" data-en="Applications SW Developer" data-es="Desarrollador de Aplicaciones SW">Applications SW Developer</span>
+                        </div>
+                        <ul class="job-description">
+                            <li data-en="Analyze client requirements and develop tailored desktop applications using modern frameworks" data-es="Analizar requerimientos de clientes y desarrollar aplicaciones de escritorio personalizadas usando frameworks modernos">Analyze client requirements and develop tailored desktop applications using modern frameworks</li>
+                            <li data-en="Create and modify DLLs to enhance software functionality based on business requirements" data-es="Crear y modificar DLLs para mejorar la funcionalidad del software según requerimientos de negocio">Create and modify DLLs to enhance software functionality based on business requirements</li>
+                            <li data-en="Collaborate effectively with cross-functional teams in English, maintaining clear communication" data-es="Colaborar efectivamente con equipos multifuncionales en inglés, manteniendo comunicación clara">Collaborate effectively with cross-functional teams in English, maintaining clear communication</li>
+                            <li data-en="Lead technical discussions and documentation in both written and spoken English" data-es="Liderar discusiones técnicas y documentación en inglés escrito y hablado">Lead technical discussions and documentation in both written and spoken English</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-tag">.NET</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">Azure</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span data-en="August 2019 - March 2022" data-es="Agosto 2019 - Marzo 2022">August 2019 - March 2022</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="company-logo">
+                        </div>
+                        <div class="timeline-header">
+                            <h3 class="company-name">Coppel</h3>
+                            <span class="job-title" data-en="Developer" data-es="Desarrollador">Developer</span>
+                        </div>
+                        <ul class="job-description">
+                            <li data-en="Developed web and desktop systems based on client requirements and proactive improvements" data-es="Desarrollé sistemas web y de escritorio basados en requerimientos y mejoras proactivas">Developed web and desktop systems based on client requirements and proactive improvements</li>
+                            <li data-en="Managed incident handling, including escalation and resolution processes" data-es="Gestioné el manejo de incidentes, incluyendo procesos de escalamiento y resolución">Managed incident handling, including escalation and resolution processes</li>
+                            <li data-en="Designed and implemented workflows and campaigns for market research initiatives" data-es="Diseñé e implementé flujos de trabajo y campañas para iniciativas de investigación de mercado">Designed and implemented workflows and campaigns for market research initiatives</li>
+                            <li data-en="Served as night operator ensuring accurate processing of vital information and portfolio generation" data-es="Operador nocturno garantizando el procesamiento preciso de información vital y generación de portafolios">Served as night operator ensuring accurate processing of vital information and portfolio generation</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-date">
+                        <span data-en="Sep 2018 - August 2019" data-es="Sep 2018 - Agosto 2019">Sep 2018 - August 2019</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="company-logo">
+                        </div>
+                        <div class="timeline-header">
+                            <h3 class="company-name">Coppel</h3>
+                            <span class="job-title" data-en="Call Center Executive" data-es="Ejecutivo de Call Center">Call Center Executive</span>
+                        </div>
+                        <ul class="job-description">
+                            <li data-en="Conducted calls for collections, promotions, and market research" data-es="Realicé llamadas para cobranza, promociones e investigación de mercado">Conducted calls for collections, promotions, and market research</li>
+                            <li data-en="Supported customer service operations with professional communication" data-es="Apoyé operaciones de servicio al cliente con comunicación profesional">Supported customer service operations with professional communication</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span class="tech-tag">CRM</span>
+                            <span class="tech-tag">Excel</span>
+                            <span class="tech-tag">Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up" data-en="Technical Expertise" data-es="Experiencia Técnica">Technical Expertise</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-en="Modern technologies and frameworks I work with" data-es="Tecnologías y frameworks modernos con los que trabajo">Modern technologies and frameworks I work with</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-card-title" data-en="Languages" data-es="Lenguajes">Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="90">C#</span>
+                        <span class="skill-tag" data-level="85">JavaScript</span>
+                        <span class="skill-tag" data-level="75">Python</span>
+                        <span class="skill-tag" data-level="90">SQL</span>
+                        <span class="skill-tag" data-level="70">PHP</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-card-title">Frameworks</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="90">.NET Core</span>
+                        <span class="skill-tag" data-level="85">ASP.NET</span>
+                        <span class="skill-tag" data-level="80">React</span>
+                        <span class="skill-tag" data-level="75">Angular</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-card-title" data-en="Tools" data-es="Herramientas">Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="95">Visual Studio</span>
+                        <span class="skill-tag" data-level="90">Git</span>
+                        <span class="skill-tag" data-level="80">Docker</span>
+                        <span class="skill-tag" data-level="85">Azure DevOps</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="skill-card-header">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M3 12v3c0 1.657 3.134 3 7 3s7-1.343 7-3v-3c0 1.657-3.134 3-7 3s-7-1.343-7-3z"/>
+                                <path d="M3 7v3c0 1.657 3.134 3 7 3s7-1.343 7-3V7c0 1.657-3.134 3-7 3S3 8.657 3 7z"/>
+                                <path d="M17 5c0 1.657-3.134 3-7 3S3 6.657 3 5s3.134-3 7-3 7 1.343 7 3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-card-title" data-en="Databases" data-es="Bases de Datos">Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="90">SQL Server</span>
+                        <span class="skill-tag" data-level="85">MySQL</span>
+                        <span class="skill-tag" data-level="75">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section section-gray" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up" data-en="Education & Certifications" data-es="Educación y Certificaciones">Education & Certifications</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-en="Academic background and professional certifications" data-es="Formación académica y certificaciones profesionales">Academic background and professional certifications</p>
+            </div>
+            <div class="credentials-grid">
+                <div class="credential-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-bg"></div>
+                    <h3 class="credential-title" data-en="Education" data-es="Educación">Education</h3>              
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="degree-title" data-en="Computing" data-es="Informática">Computing</h4>
+                            <p class="university-name" data-en="Autonomous University of Sinaloa" data-es="Universidad Autónoma de Sinaloa">Autonomous University of Sinaloa</p>
+                        </div>
+                    </div>                    
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="degree-title" data-en="Telecommunications, Systems and Electronics Engineering" data-es="Ingeniería en Telecomunicaciones, Sistemas y Electrónica">Telecommunications, Systems and Electronics Engineering</h4>
+                            <p class="university-name" data-en="Autonomous University of Sinaloa" data-es="Universidad Autónoma de Sinaloa">Autonomous University of Sinaloa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="credential-card english-cert" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-pattern"></div>
+                    <h3 class="credential-title" style="color: white; margin-bottom: 1rem;">ENGLISH LEVEL</h3>
+                    <div class="cert-main-score">
+                        <div style="font-size: 5rem; font-weight: 900; margin: 1rem 0;">C2</div>
+                    </div>
+                            <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"/>
+                            <path d="M5 5a2 2 0 00-2 2v8a2 2 0 002 2h8a2 2 0 002-2v-3a1 1 0 10-2 0v3H5V7h3a1 1 0 000-2H5z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact-section" id="contact">
+        <div class="contact-diagonal"></div>
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="contact-title" data-aos="fade-up" data-en="Let's work together" data-es="Trabajemos juntos">Let's work together</h2>
+                <p class="contact-subtitle" data-aos="fade-up" data-aos-delay="100" data-en="Ready to contribute to international projects with my technical expertise and C2 English proficiency" data-es="Listo para contribuir a proyectos internacionales con mi experiencia técnica y dominio del inglés C2">Ready to contribute to international projects with my technical expertise and C2 English proficiency</p>            
+                <div class="contact-grid" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://wa.me/526674481584" target="_blank" class="contact-item whatsapp-btn">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                    
+                    <a href="mailto:josemiguelelosegui@hotmail.com" class="contact-item">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                        </svg>
+                        <span>josemiguelelosegui@hotmail.com</span>
+                    </a>
+                    
+                    <div class="contact-item">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"/>
+                        </svg>
+                        <span>Culiacán, Sinaloa, México</span>
+                    </div>
+                </div>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
